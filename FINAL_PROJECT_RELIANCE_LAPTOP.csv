@@ -1,0 +1,351 @@
+,Brand,RAM,ROM,WINDOWS,PROCESSOR,GRAPHIC,DISPLAY,DISPLAYSIZE,PRICE
+0,HP,8,256,Windows 11,AMD Ryzen,UHD Graphics,Full HD,14.0,26990
+1,HP,8,256,Windows 11,Intel Core,Radeon Graphics,FHD,15.6,28990
+2,Lenovo,8,256,Windows 11,Intel Core,UHD Graphics,Full HD,15.6,35499
+3,HP,8,256,Windows 11,Intel Core,UHD Graphics,FHD,15.6,36999
+4,Lenovo,8,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,40499
+5,Lenovo,8,512,Windows 11,Intel Core,Xe Graphics,FHD,15.6,42990
+6,HP,8,512,Windows 11,Intel Core,Xe Graphics,FHD,15.6,42000
+7,HP,8,512,Windows 11,Intel Core,Xe Graphics,FHD,15.6,40999
+8,Asus,8,512,Windows 11,Intel Core,Xe Graphics,FHD,14.0,49999
+9,HP,8,512,Windows 11,Intel Core,UHD Graphics,Full HD,15.6,66990
+10,HP,8,512,Windows 11,Intel Core,Radeon Graphics,Full HD,15.6,61450
+11,Asus,8,512,Windows 11,Intel Core,Radeon Graphics,FHD,15.6,47999
+12,Apple,8,256,Windows 11,Intel Core,Radeon Graphics,FHD,14.0,86990
+13,Apple,8,256,Windows 11,Intel Core,UHD Graphics,FHD,13.3,86990
+14,Apple,8,512,Windows 11,Intel Core,UHD Graphics,Full HD,13.3,113013
+15,Lenovo,8,512,Windows 11,Intel Core,1650 Graphics,FHD,13.3,58099
+16,Dell,16,512,Windows 11,Intel Core,UHD Graphics,Full HD,15.6,76590
+17,Asus,8,512,Windows 11,Intel Core,MX350 Graphics,FHD,13.3,36990
+18,Acer,16,512,Windows 11,Intel Core,Integrated Graphics,FHD,14.0,38990
+19,HP,8,256,Windows 11,Intel Core,Radeon Graphics,FHD,14.0,47450
+20,Acer,4,512,Windows 11,Intel Core,1650 Graphics,FHD,15.6,25990
+21,Lenovo,8,256,Windows 11,Intel Core,UHD Graphics,FHD,15.6,45499
+22,Apple,8,256,Windows 11,Intel Core,UHD Graphics,FHD,15.6,104313
+23,Apple,8,512,Windows 11,Intel Core,Radeon Graphics,FHD,13.6,104313
+24,HP,8,512,Windows 11,Intel Core,Radeon Graphics,FHD,13.6,43949
+25,Lenovo,16,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,68999
+26,Asus,16,512,macOS,Intel Core,Xe Graphics,FHD,15.6,59999
+27,Dell,8,512,macOS,Intel Core,Xe Graphics,Full HD,15.6,68000
+28,Asus,8,512,macOS,Intel Core,Xe Graphics,FHD,15.6,36990
+29,Dell,16,512,Windows 11,Intel Core,1650 Graphics,Full HD,15.6,60580
+30,Dell,8,512,Windows 11,Intel Core,UHD Graphics, HD FHD,15.6,78999
+31,Dell,8,512,Windows 11,Intel Core,MX230 Graphics, HD FHD,14.0,45500
+32,HP,8,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,48450
+33,HP,8,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,62499
+34,HP,8,512,Windows 11,Intel Core,UHD Graphics,FHD,16.1,30416
+35,HP,8,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,38450
+36,JioBook,8,512,macOS,Intel Core,UHD Graphics,FHD,15.6,15799
+37,Microsoft,8,512,macOS,Intel Core,UHD Graphics,FHD,11.6,117000
+38,Microsoft,8,512,Windows 11,Intel Core,UHD Graphics,FHD,15.0,93990
+39,Dell,8,512,Windows 11,Intel Core,UHD Graphics,FHD,13.5,45799
+40,Dell,16,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,118499
+41,Lenovo,8,512,Windows 11,Intel Core,UHD Graphics,FHD,13.3,58199
+42,Acer,8,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,54499
+43,Dell,8,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,59490
+44,HP,16,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,92129
+45,Asus,8,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,62999
+46,Asus,8,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,74999
+47,Dell,8,512,Windows 11,Apple M1,UHD Graphics,FHD,14.0,63999
+48,Asus,8,512,Windows 11,Apple M1,UHD Graphics,FHD,14.0,41990
+49,Asus,16,512,Windows 11,Apple M2,UHD Graphics,FHD,15.6,121499
+50,Asus,16,512,Windows 10,Intel Core,UHD Graphics,FHD,15.6,105999
+51,Lenovo,4,512,Windows 10,Intel Core,UHD Graphics,FHD,17.3,21797
+52,Lenovo,4,512,Windows 10,Intel Core,UHD Graphics,FHD,10.1,28980
+53,HP,8,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,14.0,40950
+54,HP,16,512,Windows 10,AMD Ryzen,UHD Graphics,FHD,15.6,68199
+55,Dell,8,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,15.6,71499
+56,Dell,8,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,45999
+57,Asus,16,512,Windows 10,Apple M2,UHD Graphics,FHD,15.6,134999
+58,Apple,16,512,Windows 10,Apple M2,UHD Graphics,FHD,14.0,141723
+59,Asus,16,512,Windows 11,Intel Core,UHD Graphics,FHD,13.3,105990
+60,Samsung,16,512,Windows 10,Intel Core,UHD Graphics,FHD,15.6,117990
+61,Lenovo,4,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,15.6,35500
+62,Lenovo,8,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,61999
+63,Asus,16,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,118499
+64,HP,16,512,Windows 10,Intel Core,UHD Graphics,FHD,15.6,72199
+65,HP,8,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,15.6,56698
+66,HP,16,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,14.0,68199
+67,HP,8,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,14.0,58450
+68,Dell,8,512,Windows 10,Intel Core,UHD Graphics,FHD,15.6,53999
+69,Acer,4,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,14.0,23990
+70,HP,8,512,Windows 10,AMD Ryzen,UHD Graphics,FHD,14.0,65499
+71,HP,8,512,macOS,Intel Core,UHD Graphics,FHD,16.1,43200
+72,Asus,4,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,21990
+73,Asus,16,512,Windows 11,Intel Core,UHD Graphics,FHD,11.6,75799
+74,HP,16,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,103199
+75,Samsung,8,512,Windows 11,Intel Core,UHD Graphics,FHD,13.3,62490
+76,Apple,8,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,130413
+77,Lenovo,8,512,Windows 11,Intel Core,UHD Graphics,FHD,13.6,54299
+78,Lenovo,8,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,34999
+79,HP,16,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,70199
+80,HP,16,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,92199
+81,HP,16,512,Windows 11,Intel Core,UHD Graphics,FHD,13.3,63199
+82,Microsoft,8,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,15.6,71990
+83,Microsoft,8,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,12.4,73990
+84,HP,8,512,Windows 11,Intel Core,UHD Graphics,FHD,12.4,55450
+85,Lenovo,8,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,15.6,54499
+86,Asus,16,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,14.0,58999
+87,HP,8,512,Windows 10,AMD Ryzen,UHD Graphics,FHD,15.6,41950
+88,HP,8,512,Windows 11,Apple M1,UHD Graphics,FHD,14.0,37500
+89,Lenovo,8,256,macOS,AMD Ryzen,UHD Graphics,FHD,14.0,37999
+90,Dell,8,256,Windows 11,Intel Core,UHD Graphics,FHD,15.6,59299
+91,Dell,8,256,Windows 11,AMD Ryzen,UHD Graphics,FHD,14.0,44299
+92,Dell,8,256,Windows 11,AMD Ryzen,UHD Graphics,FHD,15.6,42299
+93,Lenovo,16,512,Windows 10,Intel Core,UHD Graphics,FHD,14.0,66499
+94,Avita,4,256,Windows 11,Intel Core,UHD Graphics,FHD,15.6,22999
+95,HP,8,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,75199
+96,Asus,8,256,Windows 11,Intel Core,UHD Graphics,FHD,13.3,49999
+97,Asus,4,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,23499
+98,Dell,16,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,85999
+99,HP,8,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,37999
+100,Asus,4,256,Windows 11,AMD Ryzen,UHD Graphics,FHD,15.6,21990
+101,Dell,8,1,Windows 11,Intel Core,UHD Graphics,FHD,11.6,49299
+102,Asus,8,512,Windows 11,Apple M2,UHD Graphics,FHD,15.6,34299
+103,Asus,16,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,152999
+104,Lenovo,8,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,37397
+105,HP,8,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,55450
+106,HP16-c0138AX,16,256,Windows 11,Intel Core,UHD Graphics,FHD,14.0,98879
+107,Asus,16,1,Windows 10,AMD Ryzen,UHD Graphics,FHD,16.1,107999
+108,Dell,16,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,135499
+109,Dell,8,1,Windows 11,Intel Core,UHD Graphics,FHD,15.6,72499
+110,Dell,8,256,Windows 11,Intel Core,UHD Graphics,FHD,14.0,65799
+111,Lenovo,8,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,55299
+112,Asus,16,1,Windows 11,Intel Core,UHD Graphics,FHD,15.6,105999
+113,Asus,16,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,17.3,84999
+114,Dell,8,512,Windows 11,Intel Core,3060 Graphics,FHD,15.6,59499
+115,Dell,8,512,Windows 11,Intel Core,3060 Graphics,FHD,15.6,50399
+116,HP,8,512,Windows 11,Intel Core,3060 Graphics,FHD,15.6,69999
+117,Asus,16,256,Windows 11,AMD Ryzen,3060 Graphics,FHD,15.6,117499
+118,Asus,16,512,Windows 11,AMD Ryzen,3060 Graphics,FHD,15.6,102999
+119,Asus,16,512,Windows 11,Intel Core,3060 Graphics,FHD,15.6,143999
+120,Asus,16,512,Windows 11,AMD Ryzen,3050 Graphics,FHD,15.6,84299
+121,Asus,16,1,Windows 11,Intel Core,600 Graphics,FHD,15.6,58999
+122,Lenovo,16,512,Windows 11,Intel Core,Radeon Graphics,FHD,15.6,71999
+123,Asus,8,512,Windows 11,Intel Core,MX450 Graphics,FHD,14.0,28999
+124,HP,8,512,Windows 11,AMD Ryzen,Radeon Graphics,FHD,14.0,56699
+125,HP,8,512,Windows 11,Intel Core,Radeon Graphics,FHD,14.0,62999
+126,HP,8,512,Windows 11,AMD Ryzen,Radeon Graphics,FHD,15.6,56699
+127,Asus,16,1,Windows 11,Intel Core,Radeon Graphics,FHD,15.6,80999
+128,HP,16,512,Windows 11,AMD Ryzen,Radeon Graphics,FHD,15.6,87199
+129,HP,16,512,Windows 11,Intel Core,Radeon Graphics,FHD,15.6,72199
+130,HP,16,256,Windows 11,Intel Core,Vega Graphics,FHD,14.0,62450
+131,Asus,16,512,Windows 11,Intel Core,3050Ti Graphics,FHD,15.6,184999
+132,Acer,8,512,Windows 11,Intel Core,Xe Graphics,FHD,16.0,48990
+133,Asus,16,256,Windows 11,Intel Core,UHD Graphics,Full HD,15.6,90499
+134,Lenovo,8,512,Windows 11,AMD Ryzen,GeForce Graphics,Full HD,14.0,31999
+135,HP,16,512,Windows 11,Intel Core,MX550 Graphics,FHD,15.6,71199
+136,Dell,8,256,Windows 11,Intel Core,UHD Graphics,FHD,15.6,47799
+137,Apple,8,512,Windows 11,AMD Ryzen,Xe Graphics,FHD,15.6,130413
+138,Asus,16,512,Windows 11,Intel Core,MX450 Graphics,FHD,13.3,49999
+139,Dell,8,256,Windows 11,Intel Core,UHD Graphics,FHD,16.0,44399
+140,Lenovo,8,512,Windows 11,AMD Ryzen,1650 Graphics,FHD,15.6,56799
+141,Apple,8,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,14.0,113013
+142,Lenovo,8,256,Windows 11,Intel Core,UHD Graphics,FHD,13.3,57999
+143,Lenovo,8,512,Windows 11,Intel Core,Radeon Graphics,Full HD,14.0,37999
+144,Lenovo,8,256,Windows 11,Intel Core,Xe Graphics,Full HD,15.6,39999
+145,Asus,8,512,Windows 11,Intel Core,Xe Graphics,Full HD,14.0,57999
+146,Lenovo,8,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,15.6,28980
+147,Lenovo,8,1,Windows 11,AMD Ryzen,Xe Graphics,FHD,15.6,47999
+148,Asus,8,512,Windows 11,AMD Ryzen,Radeon Graphics,FHD,15.6,49999
+149,Asus,16,512,macOS,Intel Core,X Graphics,FHD,14.0,90499
+150,Dell,16,512,Windows 11,Intel Core,X Graphics,FHD,14.0,112499
+151,Dell,8,512,Windows 11,Intel Core,Xe Graphics,FHD,15.6,56499
+152,Asus,16,512,Windows 11,Zephyrus M1,UHD Graphics,FHD,14.0,176999
+153,Dell,16,512,macOS,Intel Core,1650 Graphics,FHD,14.0,92499
+154,HP,8,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,15.6,43000
+155,Lenovo,16,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,64499
+156,Lenovo,8,512,Windows 11,Intel Core,Radeon Graphics,Full HD,15.6,31499
+157,HP,8,256,Windows 11,AMD Ryzen,AMD Graphics,FHD,14.0,32999
+158,Dell,16,1,Windows 11,Apple M2,Radeon Graphics, HD Full HD,15.6,78299
+159,Lenovo,8,512,Windows 11,AMD Ryzen,3050 Graphics,FHD,15.6,34999
+160,Acer,8,1,Windows 11,Intel Core,Integrated Graphics,FHD,15.6,44990
+161,Lenovo,8,512,Windows 11,Intel Core,Radeon Graphics,FHD,14.0,41990
+162,Lenovo,8,512,Windows 11,Apple M2,UHD Graphics,FHD,15.6,47490
+163,New,8,512,Windows 11,AMD Ryzen,HD Graphics,FHD,13.0,113990
+164,New,8,512,Windows 11,Intel Core,MX350 Graphics, HD,13.0,113990
+165,New,16,512,Windows 11,Intel Core,UHD Graphics,Full HD,13.0,162990
+166,New,32,512,Windows 11,Intel Core,UHD Graphics,Full HD,13.0,261990
+167,New,8,512,Windows 11,AMD Ryzen,3070 Graphics,FHD,13.5,103990
+168,New,16,1,Windows 11,Intel Core,Radeon Graphics,FHD,13.5,172990
+169,Dell,8,512,Windows 11,Intel Core,Xe Graphics,Full HD,14.0,81999
+170,Asus,16,512,Windows 11,Intel Core,Xe Graphics,Full HD,13.3,107999
+171,Asus,8,1,Windows 11,Intel Core,3060 Graphics,FHD,15.6,34299
+172,Asus,8,512,Windows 11,Intel Core,Integrated Graphics,Full HD,15.6,82199
+173,Asus,16,512,Windows 11,AMD Ryzen,MX350 Graphics,Full HD,13.4,140999
+174,Lenovo,16,512,Windows 11,Intel Core,1650 Graphics,FHD,14.0,62199
+175,ASUS,16,512,Windows 11,Intel Core,Vega Graphics,FHD,14.5,124999
+176,HP,16,512,Windows 11,Intel Core,1650 Graphics,FHD,13.5,128249
+177,Lenovo,8,256,Windows 11,Intel Core,3050Ti Graphics,Full HD,15.6,56499
+178,Lenovo,32,512,Windows 11,Intel Core,3060 Graphics, HD FHD,16.0,206999
+179,Dell,16,512,Windows 11,Intel Core,3060 Graphics,Full HD,14.0,81999
+180,Dell,16,512,Windows 11,Intel Core,3050 Graphics,Full HD,16.0,78299
+181,Acer,8,512,Windows 11,Intel Core,1650 Graphics,Full HD,14.0,25990
+182,Lenovo,32,256,Windows 11,Intel Core,Xe Graphics,Full HD,16.0,177999
+183,Acer,8,512,Windows 11,Intel Core,UHD Graphics, HD,14.0,33990
+184,Asus,16,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,14.0,172999
+185,Asus,16,512,Windows 11,Intel Core,Radeon Graphics,FHD,14.0,150999
+186,Lenovo,8,256,Windows 11,Intel Core,3050 Graphics,Full HD,14.0,57999
+187,HP,8,512,Windows 11,AMD Ryzen,Xe Graphics,Full HD,15.6,69999
+188,HP,16,512,Windows 11,Intel Core,Xe Graphics,Full HD,15.6,83199
+189,HP,8,512,Windows 11,Intel Core,Xe Graphics,FHD,14.0,34499
+190,Lenovo,8,512,Windows 11,AMD Ryzen,Xe Graphics,FHD,15.6,54497
+191,HP,8,256,Windows 11,Intel Core,3050 Graphics,FHD,14.0,48990
+192,Asus,8,256,Windows 11,Intel Core,UHD Graphics, HD Full HD,15.6,44999
+193,Lenovo,8,512,Windows 11,Intel Core,X Graphics,Full HD,15.6,26997
+194,Lenovo,16,512,Windows 11,AMD Ryzen,Vega Graphics,FHD,14.0,65999
+195,Dell,8,512,Windows 11,AMD Ryzen,7 Graphics,FHD,14.0,75299
+196,Microsoft,8,512,Windows 11,AMD Ryzen,Radeon Graphics,FHD,13.5,90599
+197,Microsoft,16,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,13.5,143999
+198,Lenovo,16,512,Windows 11,Intel Core,UHD Graphics,Full HD,14.0,74999
+199,Lenovo,16,512,Windows 11,AMD Ryzen,Xe Graphics,Full HD,15.6,76999
+200,Lenovo,8,256,Windows 11,AMD Ryzen,UHD Graphics,FHD,15.6,53997
+201,Lenovo,8,512,Windows 11,AMD Ryzen,Radeon Graphics,Full HD,15.6,53997
+202,Lenovo,8,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,61499
+203,Lenovo,16,512,Windows 11,Intel Core,Xe Graphics,Full HD,13.3,78499
+204,Lenovo,16,512,Windows 11,Intel Core,3050Ti Graphics,FHD,14.0,113999
+205,New,16,512,Windows 11,AMD Ryzen,Integrated Graphics,Full HD,15.0,182990
+206,Lenovo,16,1,Windows 11,Intel Core,3050 Graphics,Full HD,16.0,112999
+207,Lenovo,16,512,Windows 11,AMD Ryzen,Radeon Graphics,FHD,14.0,109999
+208,Lenovo,16,512,Windows 11,Intel Core,UHD Graphics,FHD,15.6,77999
+209,Lenovo,16,256,Windows 11,AMD Ryzen,Xe Graphics,FHD,14.0,76999
+210,Dell,8,1,Windows 11,Intel Core,UHD Graphics,FHD,15.6,72599
+211,Dell,8,256,Windows 11,Intel Core,UHD Graphics,FHD,15.6,37989
+212,HP,16,1,Windows 11,Intel Core,3050 Graphics,Full HD,15.6,80999
+213,Asus,16,1,Windows 11,Intel Core,UHD Graphics,FHD,15.6,201990
+214,Asus,16,512,Windows 11,AMD Ryzen,Xe Graphics,FHD,15.6,60999
+215,ASUS,16,512,Windows 11,Intel Core,UHD Graphics,FHD,14.5,159999
+216,Lenovo,16,512,Windows 11,Intel Core,UHD Graphics,Full HD,15.6,80999
+217,Dell,8,256,Windows 11,Intel Core,MX350 Graphics,Full HD,16.0,70999
+218,Dell,16,256,Windows 11,Intel Core,3 Graphics,Full HD,15.6,92999
+219,Lenovo,16,256,Windows 11,Intel Core,3050 Graphics,Full HD,14.0,71999
+220,New,8,256,Windows 11,Intel Core,Integrated Graphics,Full HD,13.0,113990
+221,New,16,512,Windows 11,AMD Ryzen,Radeon Graphics,FHD,13.0,192990
+222,New,8,512,Windows 11,Intel Core,Integrated Graphics,FHD,15.0,134990
+223,Dell,8,256,Windows 11,AMD Ryzen,Xe Graphics,FHD,14.0,61199
+224,Lenovo,16,512,Windows 11,Intel Core,Ti Graphics,FHD,13.3,73999
+225,Lenovo,8,512,Windows 11,Intel Core,Integrated Graphics,FHD,15.6,54997
+226,Asus,16,512,Windows 11,AMD Ryzen,Integrated Graphics,FHD,15.6,85999
+227,Lenovo,16,512,Windows 11,Intel Core,Radeon Graphics,FHD,15.6,63599
+228,Lenovo,8,512,Windows 11,Intel Core,Radeon Graphics,FHD,15.6,57499
+229,Lenovo,16,512,Windows 11,Intel Core,6700S Graphics,FHD,15.6,69999
+230,HP,8,512,Windows 11,Intel Core,6700S Graphics,FHD,15.6,73999
+231,Lenovo,8,512,Windows 10,AMD Ryzen,3050 Graphics,FHD,14.0,66990
+232,Dell,8,512,Windows 10,Intel Core,3050 Graphics,FHD,15.6,45499
+233,HP,8,512,Windows 10,AMD Ryzen,Radeon Graphics,FHD,15.6,61999
+234,HP,8,512,Windows 10,Intel Core,1650 Graphics,FHD,15.6,64499
+235,HP,8,512,Windows 10,AMD Ryzen,Xe Graphics,FHD,15.6,55950
+236,Dell,8,512,Windows 10,AMD Ryzen,UHD Graphics,FHD,15.6,45799
+237,HP,8,512,Windows 10,Intel Core,Radeon Graphics,FHD,16.1,73997
+238,HP,16,512,Windows 10,Intel Core,Xe Graphics,FHD,16.1,98997
+239,HP,8,1,Windows 10,Intel Core,Radeon Graphics,FHD,15.6,60999
+240,Asus,16,512,Windows 10,AMD Ryzen,Xe Graphics,FHD,13.4,105999
+241,AVITA,16,256,Windows 10,AMD Ryzen,Xe Graphics,FHD,14.0,59499
+242,Acer,4,512,Windows 10,Intel Core,Xe Graphics,FHD,15.6,39249
+243,HP,8,512,Windows 10,Intel Core,AMD Graphics, HD FHD,15.6,72999
+244,HP,16,512,Windows 10,Intel Core,3050 Graphics,FHD,16.1,88997
+245,HP,16,512,Windows 10,Intel Core,Ti Graphics,FHD,16.1,118997
+246,Dell,8,512,Windows 10,AMD Ryzen,1650 Graphics,FHD,14.0,60999
+247,AVITA,8,512,Windows 10,AMD Ryzen,Ti Graphics,FHD,14.0,39999
+248,Lenovo,8,256,Windows 10,Intel Core,Xe Graphics,Full HD,15.6,63190
+249,Asus,8,1,Windows 10,Intel Core,GeForce Graphics,FHD,14.0,51999
+250,Asus,4,512,Windows 10,AMD Ryzen,Xe Graphics, HD FHD,14.0,30999
+251,Lenovo,8,512,Windows 10,Intel Core,UHD Graphics, HD Full HD,14.0,59999
+252,Lenovo,16,512,Windows 11,Intel Core,1650Ti Graphics,Full HD,16.0,132999
+253,Lenovo,8,512,Windows 11,Intel Core,1650 Graphics,Full HD,15.6,47999
+254,Asus,8,512,Windows 11,Intel Core,UHD Graphics,Full HD,14.0,34990
+255,Asus,4,256,Windows 11,Intel Core,1650 Graphics,FHD,14.0,23499
+256,Asus,8,512,Windows 11,Intel Core,3050 Graphics,FHD,14.0,48499
+257,Asus,16,256,Windows 11,Intel Core,1650 Graphics,FHD,14.0,89999
+258,Lenovo,8,512,Windows 11,Intel Core,1650 Graphics,FHD,15.6,55299
+259,Lenovo,16,512,Windows 11,AMD Ryzen,Intel Graphics, HD FHD,15.6,69990
+260,Lenovo,16,512,Windows 10,AMD Ryzen,UHD Graphics,FHD,15.6,76990
+261,HP,8,1,Windows 10,Intel Core,1650Ti Graphics,FHD,14.0,55450
+262,Lenovo,8,1,Windows 10,Intel Core,3050 Graphics,FHD,15.6,65990
+263,AVITA,4,512,Windows 10,Intel Core,3060 Graphics, HD FHD,14.0,22999
+264,Lenovo,8,512,Windows 10,Intel Core,Intel Graphics,FHD,14.0,62999
+265,AVITA,4,256,Windows 10,Intel Core,Xe Graphics,FHD,14.0,22999
+266,HP,8,512,Windows 10,Intel Core,330 Graphics,Full HD,15.6,69197
+267,HP,16,512,Windows 10,Intel Core,520 Graphics, HD  HD,15.6,88199
+268,HP,8,512,Windows 10,AMD Ryzen,UHD Graphics,Full HD,14.0,58450
+269,Lenovo,512,512,Windows 10,Intel Core,3060 Graphics,Full HD,14.0,64999
+270,Asus,8,1,Windows 11,AMD Ryzen,Radeon Graphics,Full HD,14.0,36199
+271,Lenovo,8,512,Windows 11,Intel Core,UHD Graphics, HD Full HD,15.6,32499
+272,Asus,8,256,Windows 11,AMD Ryzen,HD Graphics, HD FHD,15.6,45999
+273,HP,8,256,Windows 11,Intel Core,Xe Graphics,FHD,15.6,55948
+274,Lenovo,8,256,Windows 10,Intel Core,Xe Graphics,Full HD,14.0,45299
+275,Lenovo,8,1,Windows 10,Intel Core,Xe Graphics,FHD,15.6,74990
+276,HP,8,512,Windows 10,Intel Core,MX450 Graphics,FHD,15.6,64450
+277,HP,8,512,Windows 10,Intel Core,UHD Graphics,Full HD,14.0,58450
+278,Asus,16,512,Windows 10,Intel Core,1650 Graphics, HD FHD,15.6,66999
+279,Apple,8,512,Windows 10,Intel Core,Xe Graphics,FHD,13.3,95699
+280,Asus,4,256,macOS,Intel Core,UHD Graphics,Full HD,14.0,45999
+281,HP,8,512,Windows 10,Intel Core,1650 Graphics,FHD,13.3,77999
+282,HP,8,256,Windows 10,Intel Core,1650Ti Graphics, HD FHD,15.6,42997
+283,Asus,16,256,Windows 11,Apple M1,Radeon Graphics,FHD,15.6,84999
+284,Asus,4,512,Windows 10,Intel Core,Xe Graphics,Full HD,13.3,29999
+285,Dell,16,512,Windows 11,AMD Ryzen,UHD Graphics,Full HD,15.6,66799
+286,Lenovo,8,512,Windows 11,Intel Core,UHD Graphics,Full HD,14.0,57299
+287,Dell,16,512,Windows 11,AMD Ryzen,UHD Graphics,Full HD,15.6,70399
+288,Dell,16,256,Windows 11,Intel Core,MX350 Graphics,Full HD,15.6,77499
+289,Lenovo,8,512,Windows 10,Intel Core,Xe Graphics, HD FHD,15.6,61499
+290,AVITA,8,256,Windows 11,Intel Core,1650 Graphics,FHD,14.0,48249
+291,Asus,4,512,Windows 10,Intel Core,UHD Graphics, HD FHD,14.0,24999
+292,Lenovo,16,512,Windows 10,Intel Core,Radeon Graphics,FHD,14.0,86299
+293,Asus,8,1,Windows 11,Intel Core,UHD Graphics,FHD,14.0,38499
+294,Asus,8,512,Windows 11,Intel Core,3050 Graphics,FHD,14.0,44990
+295,HP,4,512,Windows 11,AMD Ryzen,UHD Graphics,FHD,14.0,23416
+296,Dell,8,512,Windows 11,Intel Core,Integrated Graphics,Full HD,15.6,43450
+297,Asus,8,512,Windows 10,Intel Core,UHD Graphics,FHD,15.6,58599
+298,Microsoft,8,512,Windows 11,Intel Core,MX450 Graphics,FHD,12.3,82999
+299,Dell,8,512,Windows 11,Intel Core,MX450 Graphics,FHD,14.0,38999
+300,Dell,8,1,Windows 11,Intel Core,620 Graphics,FHD,15.6,45799
+301,Dell,8,256,Windows 11,AMD Ryzen,520 Graphics,FHD,15.6,50999
+302,HP,8,256,Windows 10,Intel Core,Radeon Graphics,FHD,15.6,61999
+303,Asus,8,256,Windows 10,Intel Core,Integrated Graphics, HD,15.6,51990
+304,Dell,8,128,Windows 10,AMD Ryzen,UHD Graphics, HD FHD,14.0,53099
+305,Dell,8,256,Windows 10,Intel Core,XE Graphics,FHD,14.0,43799
+306,Dell,8,512,Windows 11,Intel Core,Xe Graphics, HD FHD,15.6,45799
+307,Dell,8,256,Windows 10,Intel Core,Radeon Graphics,FHD,15.6,45799
+308,Lenovo,8,256,Windows 10,AMD Ryzen,Intel Graphics, HD FHD,15.6,53499
+309,Lenovo,16,256,Windows 10,Intel Core,Integrated Graphics,FHD,15.6,69499
+310,Lenovo,16,256,Windows 10,Intel Core,1650Ti Graphics,Full HD,14.0,96499
+311,Lenovo,16,512,Windows 10,Intel Core,MX330 Graphics,FHD,15.6,107999
+312,Lenovo,8,512,Windows 10,AMD Ryzen,UHD Graphics, HD FHD,15.6,60999
+313,Lenovo,16,512,Windows 11,Intel Core,UHD Graphics, HD FHD,14.0,64499
+314,Lenovo,16,512,Windows 11,Intel Core,UHD Graphics, HD FHD,14.0,87999
+315,AVITA,8,512,Windows 10,Intel Core,Xe Graphics,FHD,14.0,25999
+316,Dell,8,512,Windows 11,Intel Core,Xe Graphics,FHD,15.6,59999
+317,Dell,8,256,Windows 11,Intel Core,Radeon Graphics,FHD,15.6,58499
+318,HP,8,512,Windows 10,Intel Core,3050 Graphics,FHD,16.1,62497
+319,Asus,8,256,Windows 10,AMD Ryzen,Xe Graphics,FHD,14.0,74999
+320,Lenovo,8,512,Windows 11,AMD Ryzen,Xe Graphics,FHD,15.6,36980
+321,Lenovo,8,512,Windows 11,Intel Core,Xe Graphics,FHD,15.6,31499
+322,HP,16,512,Windows 11,Intel Core,AMD Graphics,FHD,13.3,85199
+323,HP,8,512,Windows 11,AMD Ryzen,Intel Graphics,FHD,14.0,46200
+324,Asus,8,512,Windows 11,Intel Core,Intel Graphics,FHD,15.6,33990
+325,Asus,8,256,Windows 11,Intel Core,1650 Graphics,FHD,15.6,59999
+326,HP,8,256,Windows 11,Intel Core,1650 Graphics, HD FHD,15.6,57450
+327,MSI,4,512,Windows 10,Intel Core,UHD Graphics,Full HD,14.0,29990
+328,Dell,8,256,Windows 11,Gen Core,UHD Graphics,Full HD,14.0,60599
+329,Dell,16,256,Windows 11,Intel Core,UHD Graphics,FHD,15.6,65799
+330,Dell,8,512,Windows 10,Intel Core,UHD Graphics, HD,15.6,58199
+331,Asus,8,256,Windows 10,Intel Core,X Graphics,FHD,14.0,28990
+332,Asus,8,256,Windows 11,Intel Core,Xe Graphics,FHD,15.6,42999
+333,Lenovo,8,256,Windows 11,Intel Core,UHD Graphics,FHD,15.6,42999
+334,Lenovo,4,256,Windows 11,Intel Core,Intel Graphics, HD FHD,11.6,25980
+335,MSI,8,512,Windows 10,Gen Core,Integrated Graphics,FHD,14.0,44999
+336,Lenovo,16,512,Windows 11,Intel Core,Xe Graphics,FHD,14.0,76999
+337,Lenovo,8,512,Windows 10,AMD Ryzen,UHD Graphics, HD FHD,14.0,64799
+338,HP,16,1,Windows 10,Intel Core,UHD Graphics,FHD,14.0,114574
+339,Lenovo,16,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,70999
+340,Lenovo,8,256,Windows 11,Intel Core,1650Ti Graphics, HD,14.0,34499
+341,HP,8,512,Windows 11,AMD Ryzen,Xe Graphics,Full HD,15.6,59999
+342,Lenovo,8,512,Windows 11,Intel Core,UHD Graphics,FHD,14.0,57299
+343,Asus,16,512,Windows 11,AMD Ryzen,1650 Graphics,FHD,14.0,59999
+344,Samsung,16,512,Windows 11,Intel Core,UHD Graphics,Full HD,15.6,61490
+345,Lenovo,32,1,Windows 11,Intel Core,Radeon Graphics,Full HD,16.0,182999
+346,Asus,16,1,Windows 11,Intel Core,Xe Graphics,Full HD,17.3,106874
+347,Apple,8,512,macOS,Apple M2,3070 Graphics,Full HD,13.6,130413
+348,HP,16,1,Windows 11,Intel Core,3060 Graphics,FHD,16.1,121990
+349,Apple,8,256,macOS,Apple M2,3050 Graphics,FHD,13.6,104313
